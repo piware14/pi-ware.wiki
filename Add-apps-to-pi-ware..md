@@ -29,4 +29,6 @@ To add an app to ``pi-ware``, you need to have 3 core files,
 
 
 ***
-Next: [Add an app to Pi-Ware (Tutorial)](https://github.com/zachthecoder14/pi-ware/wiki/Add-apps-to-pi-ware.-(Tutorial)).
+Previus: [Pi-Ware wiki homepage](https://github.com/zachthecoder14/pi-ware/wiki)
+
+Next: [Add an app to Pi-Ware (Tutorial)](https://github.com/zachthecoder14/pi-ware/wiki/Add-apps-to-pi-ware.-(Tutorial))
