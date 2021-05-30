@@ -12,10 +12,6 @@
 
 <a href="https://oxmc.github.io/pi-ware/apps/current/" alt="App list">App list</a>
 
-**Look at our wiki**:
-
-<a href="https://github.com/zachthecoder14/pi-ware/wiki/" alt="Pi-Ware wiki">The Pi-Ware wiki</a>
-
 **How to add an app to pi-ware**:
 
 <a href="https://github.com/zachthecoder14/pi-ware/wiki/Add-apps-to-pi-ware.-(Tutorial)" alt="How to add an app to pi-ware-wiki">How to add an app to pi-ware wiki page</a>
