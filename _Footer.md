@@ -1,3 +1,3 @@
-pi-ware is maintained by zachthecoder14.
+pi-ware is maintained by The Pi-Ware-Team.
 
 © Copyright 2021 The pi-ware team. All rights reserved.
