@@ -16,7 +16,7 @@ To add an app to ``pi-ware``, you need to have 3 core files,
    sudo $PACKMANG packagename
   ```
 
-## 3. ``uninstall``
+## 3. ``uninstall`` (no extension)
    -As stated before, if your app installs any dependencies you have to add the following line to your script,
   ```
     export PW_PREFIX="$HOME/.local/share/pi-ware"
