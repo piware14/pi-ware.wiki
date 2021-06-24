@@ -161,7 +161,7 @@ Notice the ``warning`` function?
 
 That allows us to ``warn`` the user about what ever we want for a certain amount of time.
 
-To use it you run: ``warning amountoftime "message"
+To use it you run: ``warning amountoftime "message"``
 
 # That's all folks!
 
