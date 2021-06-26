@@ -27,6 +27,8 @@ MyApp/
 
 If you want to add an icon make sure it is in ``.PNG`` form,
 
+And the dimensions are 35x35,
+
 name it ``icon.png``
 
 Then your directory tree will look like:
