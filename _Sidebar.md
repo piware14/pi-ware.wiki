@@ -10,8 +10,8 @@
 
 **Our website**:
 
-<a href="https://oxmc.github.io/pi-ware/" alt="Pi-Ware website">The Pi-Ware website</a>
+<a href="https://pi-ware.ml/" alt="Pi-Ware website">The Pi-Ware website</a>
 
 **Current app list**:
 
-<a href="https://oxmc.github.io/pi-ware/apps/current/" alt="App list">App list</a>
+<a href="https://pi-ware.ml/apps/current/" alt="App list">App list</a>
