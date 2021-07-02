@@ -1,11 +1,10 @@
-We have added a pi-ware utility to your terminal!
+We have added the ability to add website links in your app!
 
-To use it run ``pi-ware --help``
+To add a website create a new file called website (No extention),
 
-To install an app from terminal run ``pi-ware --install AppName``
+Then add the link you want people to see!
 
-For example, if you want to install CryApp run: ``pi-ware --install CryApp``
+Done! Users will now see the link.
 
-Same thing for uninstall.
-
-Example ``pi-ware --uninstall CryApp``
+Example: CryApp
+![Example](https://raw.githubusercontent.com/piware14/pi-ware/main/doc/2021-07-01-191232_1920x1080_scrot.png)
