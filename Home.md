@@ -8,7 +8,7 @@ and how to help with pi-ware development.
 
 # Want to learn about the latest pi-ware news?
 
-[Latest news](https://github.com/https://github.com/piware14/pi-ware/wiki/new-stuff)
+[Latest news](https://github.com/piware14/pi-ware/wiki/new-stuff)
 
 ***
 
