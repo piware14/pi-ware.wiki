@@ -13,22 +13,22 @@ To add an app to ``pi-ware``, you need to have 3 core files,
   ```
    and to install a package run,
   ```
-   sudo $PACKMANG packagename
+   sudo $PACMANG packagename
   ```
 
 ## 3. ``uninstall`` (no extension)
    -As stated before, if your app installs any dependencies you have to add the following line to your script,
   ```
     export PW_PREFIX="$HOME/.local/share/pi-ware"
-    PACMANG="$(cat $PW_PREFIX/inst-pref)"
+    PACMANG="$(cat $PW_PREFIX/uninst-pref)"
   ```
    then to uninstall a package run,
   ```
-   sudo $PACKMANG packagename
+   sudo $PACMANG packagename
   ```
 
 
 ***
-Previus: [Pi-Ware wiki homepage](https://github.com/zachthecoder14/pi-ware/wiki)
+Previus: [Pi-Ware wiki homepage](https://github.com/piware1414/pi-ware/wiki)
 
-Next: [Add an app to Pi-Ware (Tutorial)](https://github.com/zachthecoder14/pi-ware/wiki/Add-apps-to-pi-ware.-(Tutorial))
+Next: [Add an app to Pi-Ware (Tutorial)](https://github.com/piware14/pi-ware/wiki/Add-apps-to-pi-ware.-(Tutorial))
