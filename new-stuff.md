@@ -1,10 +1,5 @@
-We have added the ability to add website links in your app!
+# NEW STUFF
 
-To add a website create a new file called website (No extention),
+## We have made pi-ware christmas themed during the month of december!
 
-Then add the link you want people to see!
-
-Done! Users will now see the link.
-
-Example: CryApp
-![Example](https://raw.githubusercontent.com/piware14/pi-ware/main/doc/2021-07-01-191232_1920x1080_scrot.png)
+![Pi-Ware logo christmas editon](pi-ware.ml/assets/images/Screenshot%20from%202021-12-10%2016-15-17.png)
