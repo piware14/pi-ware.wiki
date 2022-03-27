@@ -50,30 +50,13 @@ Here's an example install script:
 ```
 #!/bin/bash
 
+#load functions
+source "$HOME/pi-ware/func/api" || echo "failed to source $HOME/pi-ware/func/api"
+
 #Variables
 AppName="MyApp"
 AppLocation="Menu > Accessories > $AppName"
 RepoUrl="https://example.com/$AppName"
-export PW_PREFIX="$HOME/.local/share/pi-ware"
-PACMANG="$(cat $PW_PREFIX/inst-pref)"
-fwe=""
-ers=""
-
-#Functions
-function error {
-  echo -e "\e[91m$1\e[39m"
-  if [ "$2" == "exit" ]; then
-    exit 1
-  else
-    fwe="1"
-    ers+="$1"
-  fi
-}
-
-function warning {
-  echo -e "\e[91m$2\e[39m"
-  sleep "$1"
-}
 
 #Main
 echo "Installing $AppName"
@@ -90,7 +73,7 @@ if [ "${fwe}" == "1" ]; then
   echo "This script finished with errors, Here are the errors: ${ers}"
   exit 1
 elif [ "${fwe}" == "0" ]; then
-  echo "Successfully installed $AppName. You can find it in %AppLocation."
+  echo "Successfully installed $AppName. You can find it in $AppLocation."
   echo "Closing in 5 seconds."
   sleep 5s
   exit 0
@@ -100,9 +83,9 @@ fi
 
 Notice the ``error`` function?
 
-That function allows you to inform the user when a hence ``error``, accurs.
+That function allows you to inform the user when a hence ``error``, occurs.
 
-Also notice when we clone the github repo, the error function has ``exit`` at the end of it?
+Also notice when we clone the GitHub repo, the error function has ``exit`` at the end of it?
 
 That tells the script to exit with exit code 1, which means exit error.
 
@@ -115,29 +98,12 @@ here's a ``uninstall`` script example:
 ```
 #!/bin/bash
 
+#load functions
+source "$HOME/pi-ware/func/api" || echo "failed to source $HOME/pi-ware/func/api"
+
 #Variables
 AppName="MyApp"
 RepoUrl="https://example.com/$AppName"
-export PW_PREFIX="$HOME/.local/share/pi-ware"
-PACMANG="$(cat $PW_PREFIX/inst-pref)"
-fwe=""
-ers=""
-
-#Functions
-function error {
-  echo -e "\e[91m$1\e[39m"
-  if [ "$2" == "exit" ]; then
-    exit 1
-  else
-    fwe="1"
-    ers+="$1"
-  fi
-}
-
-function warning {
-  echo -e "\e[91m$2\e[39m"
-  sleep "$1"
-}
 
 #Main
 warning 5 "Warning: Uninstall $AppName will remove any saved data associated with $AppName. /n To cancel press CTRL + C in the next 5 seconds."
@@ -161,12 +127,10 @@ fi
 
 Notice the ``warning`` function?
 
-That allows us to ``warn`` the user about what ever we want for a certain amount of time.
+That allows us to ``warn`` the user about whatever we want for a certain amount of time.
 
-To use it you run: ``warning amountoftime "message"``
+To use it you run: ``warning 5 "message"``
 
 # That's all folks!
 
 That's all you need to make an app for pi-ware, but remember to test it.
-
-This page is continued [here](,).
